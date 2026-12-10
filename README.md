@@ -2,6 +2,14 @@
 
 Informatics student at **TUM** in Munich. I build AI-powered apps and small tools that I actually use every day, and I'm interested in the right ways of putting AI to work.
 
+### 🎓 Bachelor thesis
+
+Working on **visually grounded machine translation** of culturally specific concepts in low-resource languages (Arabic varieties, with Turkish as a case study) on the MMCultureQA dataset, supervised by Dr. Santanu Pal. I'm looking at when models actually rely on the image and using logit-lens analysis to see what happens inside them. Part of it goes into **SemEval-2027**.
+
+### 🚀 Startup
+
+Co-founding a startup with two friends from TUM, building an AI product for running offices. Early days, more soon.
+
 ### 🔭 Currently building
 
 - **[Swipelist](https://github.com/btylmz5/swipelist)**: describe the playlist you want in your own words, swipe through songs Tinder-style, save it to Spotify. *SwiftUI · Claude · Supabase · Spotify API*
