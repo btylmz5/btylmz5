@@ -8,7 +8,7 @@ Working on **visually grounded machine translation** of culturally specific conc
 
 ### 🚀 Startup
 
-Co-founding a startup with two friends from TUM, building an AI product for running offices. Early days, more soon.
+Co-founding **Qahya** with two friends from TUM: an AI office manager that takes care of running a company's office. Early days, more soon. *(closed source)*
 
 ### 🔭 Currently building
 
